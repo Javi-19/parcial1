@@ -47,8 +47,12 @@ public class MeasurementService {
         measurementRepository.save(measurement);
     }
 
-    public List<Measurement> getMeasurementService(){
+    public List<Measurement> getMeasurement(){
         return measurementRepository.findAll();
+    }
+
+    public Measurement findById(int id){
+        return measurementRepository.findById(id);
     }
 
 }

@@ -17,6 +17,6 @@ public class MeasurementRepository {
         return measurements;
     }
     public Measurement findById(int id){
-        return measurements.stream().filter(m->m.getId()= )
+        return measurements.stream().filter(m->m.getId()==id).findFirst().get();
     }
 }
