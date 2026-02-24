@@ -11,7 +11,7 @@ import java.util.List;
 
 @Component
 public class MeasurementService {
-    @Autowired
+
     private DeviceRepository repository;
     @Autowired
     private MeasurementRepository measurementRepository;

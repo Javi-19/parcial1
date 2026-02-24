@@ -25,7 +25,7 @@ public class MeasurementView {
             builder.append("<td>" + measurement1.getId() + "</td>");
             builder.append("<td>" + measurement1.getTimestamp() + "</td>");
             builder.append("<td>" + measurement1.getValue() + "</td>");
-            builder.append("<td>" + measurement1.getDeviceId().stream().map(m -> m.getDeviceId()).collect(Collectors.joining(", "))
+            builder.append("<td>" + measurement1.getDeviceId()
                     + "</td>");
             builder.append("</tr>");
         }

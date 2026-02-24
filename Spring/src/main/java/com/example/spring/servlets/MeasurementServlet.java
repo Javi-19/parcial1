@@ -35,9 +35,9 @@ public class MeasurementServlet extends HttpServlet {
         builder.append("<head>");
         builder.append("</head>");
         builder.append("<body>");
-        builder.append("<div id=\"successBox\" class=\"message\"> Measurement agregada exitosamente</div>");
+        builder.append("<div id=\"successBox\" class=\"message\"> Measurement added successfully</div>");
         builder.append("<a href=\"/auth/login\" class=\"logout\">Cerrar sesión</a>");
-        builder.append("<h1>Lista de Measurements</h1>");
+        builder.append("<h1>List of Measurements</h1>");
         builder.append("<div class=\"table-container\">");
         builder.append(view.listMeasurements(measurements));
         builder.append("</div>");

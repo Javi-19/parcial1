@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Context docBase="/home/ingesoft/Downloads/apache-tomcat-10.1.52">
+  <Resources cacheMaxSize="10240">
+    <PreResources base="/home/ingesoft/Downloads/Spring/target/classes" className="org.apache.catalina.webresources.DirResourceSet" webAppMount="/WEB-INF/classes"/>
+  </Resources>
+</Context>
